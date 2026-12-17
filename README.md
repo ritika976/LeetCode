@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/ritika976/LeetCode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/ritika976/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0977-squares-of-a-sorted-array](https://github.com/ritika976/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritika976/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ritika976/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -21,6 +22,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/ritika976/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritika976/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3886-sum-of-sortable-integers](https://github.com/ritika976/LeetCode/tree/master/3886-sum-of-sortable-integers) |
 ## Math
@@ -136,4 +138,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ritika976/LeetCode/tree/master/0014-longest-common-prefix) |
+## Two Pointers
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/ritika976/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
