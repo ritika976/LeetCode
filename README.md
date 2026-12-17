@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/ritika976/LeetCode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/ritika976/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0073-set-matrix-zeroes](https://github.com/ritika976/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/ritika976/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritika976/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -63,6 +64,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/ritika976/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritika976/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Stack
 |  |
@@ -105,6 +107,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ritika976/LeetCode/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/ritika976/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
