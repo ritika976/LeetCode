@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ritika976/LeetCode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/ritika976/LeetCode/tree/master/0014-longest-common-prefix) |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritika976/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ritika976/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -36,6 +37,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/ritika976/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/ritika976/LeetCode/tree/master/0058-length-of-last-word) |
 | [0402-remove-k-digits](https://github.com/ritika976/LeetCode/tree/master/0402-remove-k-digits) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ritika976/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -130,4 +132,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ritika976/LeetCode/tree/master/1201-ugly-number-iii) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/ritika976/LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
