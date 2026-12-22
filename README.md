@@ -25,6 +25,7 @@
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/ritika976/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritika976/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritika976/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3886-sum-of-sortable-integers](https://github.com/ritika976/LeetCode/tree/master/3886-sum-of-sortable-integers) |
 ## Math
 |  |
@@ -46,6 +47,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ritika976/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ritika976/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/ritika976/LeetCode/tree/master/2409-count-days-spent-together) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritika976/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritika976/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ritika976/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Depth-First Search
@@ -79,6 +81,7 @@
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/ritika976/LeetCode/tree/master/0402-remove-k-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritika976/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -109,10 +112,12 @@
 | [0001-two-sum](https://github.com/ritika976/LeetCode/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/ritika976/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritika976/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritika976/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Combinatorics
 |  |
 | ------- |
