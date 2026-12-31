@@ -30,6 +30,7 @@
 ## Math
 |  |
 | ------- |
+| [0507-perfect-number](https://github.com/ritika976/LeetCode/tree/master/0507-perfect-number) |
 | [1201-ugly-number-iii](https://github.com/ritika976/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [2409-count-days-spent-together](https://github.com/ritika976/LeetCode/tree/master/2409-count-days-spent-together) |
