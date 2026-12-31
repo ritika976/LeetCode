@@ -2,7 +2,6 @@ class Solution {
 public:
     bool checkPerfectNumber(int num) {
         int sum = 0;
-        int temp = num;
 
         if(num <= 1) return false;
 
