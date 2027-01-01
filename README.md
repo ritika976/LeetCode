@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/ritika976/LeetCode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/ritika976/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0073-set-matrix-zeroes](https://github.com/ritika976/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0229-majority-element-ii](https://github.com/ritika976/LeetCode/tree/master/0229-majority-element-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/ritika976/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritika976/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -23,6 +24,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/ritika976/LeetCode/tree/master/0229-majority-element-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/ritika976/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritika976/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritika976/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -112,11 +114,13 @@
 | ------- |
 | [0001-two-sum](https://github.com/ritika976/LeetCode/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/ritika976/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0229-majority-element-ii](https://github.com/ritika976/LeetCode/tree/master/0229-majority-element-ii) |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritika976/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/ritika976/LeetCode/tree/master/0229-majority-element-ii) |
 | [1512-number-of-good-pairs](https://github.com/ritika976/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritika976/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Combinatorics
@@ -156,4 +160,8 @@
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/ritika976/LeetCode/tree/master/0876-middle-of-the-linked-list) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/ritika976/LeetCode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
